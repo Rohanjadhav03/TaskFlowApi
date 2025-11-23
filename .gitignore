@@ -1,0 +1,26 @@
+# Visual Studio files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# Publish folders
+publish/
+out/
+
+# Logs
+*.log
+
+# User-specific files
+*.userosscache
+*.sln.docstates
+*.csproj.user
+
+# Others
+node_modules/
