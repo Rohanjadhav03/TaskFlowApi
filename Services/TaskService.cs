@@ -69,5 +69,10 @@ namespace TaskFlowWebApi.Services
             await _repo.DeleteTask(task);
             return true;
         }
+
+        public Task<List<TaskItem>> Filter(int userId, string? status, string? category, string? priority, string? search)
+        {
+            return _repo.FilterTasks(userId, status, category, priority, search);
+        }
     }
 }

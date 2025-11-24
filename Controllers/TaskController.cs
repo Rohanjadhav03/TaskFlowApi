@@ -75,5 +75,18 @@ namespace TaskFlowWebApi.Controllers
 
             return Ok("Task deleted");
         }
+
+        [HttpGet("filter")]
+        public async Task<IActionResult> FilterTasks(
+    [FromQuery] string? status,
+    [FromQuery] string? category,
+    [FromQuery] string? priority,
+    [FromQuery] string? search)
+        {
+            var userId = GetUserId();
+            var tasks = await _service.Filter(userId, status, category, priority, search);
+
+            return Ok(tasks);
+        }
     }
 }

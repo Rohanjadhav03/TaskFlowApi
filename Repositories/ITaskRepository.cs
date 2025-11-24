@@ -9,5 +9,7 @@ namespace TaskFlowWebApi.Repositories
         Task AddTask(TaskItem task);
         Task UpdateTask(TaskItem task);
         Task DeleteTask(TaskItem task);
+
+        Task<List<TaskItem>> FilterTasks(int userId, string? status, string? category, string? priority, string? search);
     }
 }
